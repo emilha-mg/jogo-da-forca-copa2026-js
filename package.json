@@ -1,0 +1,17 @@
+{
+  "name": "jogo-da-forca-copa2026",
+  "version": "1.0.0",
+  "description": "Jogo da Forca com temática da Copa do Mundo 2026",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "javascript",
+    "nodejs",
+    "jogo-da-forca",
+    "copa-2026",
+    "terminal"
+  ],
+  "author": "Emilha de Souza",
+  "license": "MIT"
+}
